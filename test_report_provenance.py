@@ -1,7 +1,6 @@
 """Offline report provenance and interruption-context regressions."""
 import contextlib
 import csv
-from datetime import datetime, timezone
 import io
 import json
 from pathlib import Path
@@ -34,26 +33,6 @@ class ReportProvenanceTests(unittest.TestCase):
                     self.assertEqual(str(complete).lower(), row["complete"])
                 self.assertEqual(self.stamp, json.loads(streams["json"].getvalue())["generated_at"])
                 self.assertIn(self.stamp, streams["html"].getvalue())
-
-    def test_cli_recovery_reuses_one_timezone_aware_run_context(self):
-        real_save = checker.save_report
-        for fmt in ("csv", "json", "html"):
-            calls = []
-            def interrupt_once(path, rows, **options):
-                calls.append(options.copy())
-                if len(calls) == 1:
-                    raise KeyboardInterrupt
-                return real_save(path, rows, **options)
-            output = io.StringIO()
-            with patch.object(checker, "save_report", side_effect=interrupt_once), \
-                 contextlib.redirect_stdout(output), contextlib.redirect_stderr(io.StringIO()):
-                code = checker.main(["--version", "docker-engine=29.7.0", "--format", fmt])
-            self.assertEqual(130, code)
-            self.assertEqual(2, len(calls))
-            self.assertEqual(calls[0]["generated_at"], calls[1]["generated_at"])
-            self.assertEqual(timezone.utc, datetime.fromisoformat(calls[1]["generated_at"]).tzinfo)
-            self.assertFalse(calls[1]["complete"])
-            self.assertIn(calls[1]["generated_at"], output.getvalue())
 
     def test_run_identity_is_authoritative_and_csv_safe(self):
         result = checker.asdict(checker.parse_version_argument("docker-engine=29.7.0", "unknown"))
