@@ -1,0 +1,88 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Offline Docker CopyEscape evidence checker for CVE-2026-17106. Docker version and build-configuration evidence. Standalone Python; JSON/CSV/HTML reports; no exploit payloads.",
+   "icon_sha256": "b30272282940d6619fad43d31a87975dc5d89eb6a66bf9176861c1c2b4ca6ce4",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": null,
+   "owner": "CompleteTech-Security",
+   "repo": "copyescape-check",
+   "topics": [
+    "cli",
+    "cve-2026-17106",
+    "docker",
+    "evidence-based",
+    "html-report",
+    "offline",
+    "python",
+    "security",
+    "security-audit",
+    "security-tools"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/card.svg",
+   "record:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "33e3f9eb657aa14055d6b406708f16e42a0f2ca18305f8ef0872f4f810341e34"
+   },
+   "docs/images/banner.png": {
+    "sha256": "5993960cf8daf0a93d307f7d2a36ecc0345653aff477888636d8dafdb6ee8490"
+   },
+   "docs/images/card.svg": {
+    "sha256": "d20d5f142f5be85c2c525111a6cb17db1fa6c77e334fe48e8184603b5f82bd74"
+   },
+   "docs/images/report-light.png": {
+    "sha256": "8926dbc78b59be50419884c8de75b89b935e36f6e99bd2c067a0ae8273d63eb7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "card.svg": {
+   "bytes": 25139,
+   "fingerprint": "401b7f4851909a7b6df398bcb0cf47d1f01e1439181b543fa6399942cfb7f499",
+   "repository_id": 1431655565,
+   "sha256": "d20d5f142f5be85c2c525111a6cb17db1fa6c77e334fe48e8184603b5f82bd74",
+   "staged_description": {
+    "live_description_sha256": "e5bf442d00519cfe8a5ae56c41275a886d0b00948b035a65f1ce2fff6ad194c2",
+    "sha256": "fbe1b2c7e80dcb525648c92ad8b33b0f1d0d4dbe527c988345db4b7694a1b23e",
+    "text": "Check reported Docker CopyEscape evidence for CVE-2026-17106 with the CompleteTech LLC checker."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "e3a35f9dd601a39c47ad12a6a6bf65be2124958f558b59a6913cb418e6590179",
+  "first_run_at": "2026-12-02T09:04:34Z",
+  "last_changed_at": "2026-12-02T09:04:34Z",
+  "last_run_at": "2026-12-02T09:04:34Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/report-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/copyescape-check",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
