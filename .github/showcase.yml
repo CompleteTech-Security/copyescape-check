@@ -1,0 +1,5 @@
+for: CompleteTech-Security/copyescape-check
+subtitle: Docker cp files that land outside their destination
+chips:
+  key:
+  - Fixed in Engine 29.7.0
