@@ -1,0 +1,151 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Check Docker versions for CVE-2026-17106 (docker cp destination escape) offline, with CompleteTech LLC reports.",
+   "icon_sha256": "4a7c77459126e63b81d08178146b8b8d9255ef50dff40a7c33079cebfbf5c65b",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": "84b4229cd37db391b89827ca977adf040474a2ebcbc23152927685eeb32de05f",
+   "owner": "CompleteTech-Security",
+   "repo": "copyescape-check",
+   "topics": [
+    "cli",
+    "cve-2026-17106",
+    "docker",
+    "evidence-based",
+    "html-report",
+    "offline",
+    "python",
+    "security",
+    "security-audit",
+    "security-tools"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "94598aee2cf404989e4098c41473ee6a257fda416b5e06145954bbd2eb5fcecb"
+   },
+   "docs/images/banner.png": {
+    "sha256": "216ac3070f1f33b82b70088326745dcc0ecc8451effbba5319a3f07a8cb8ac1a"
+   },
+   "docs/images/card.svg": {
+    "sha256": "4e9268544c17e9dd7bbd339cc3bd66e042a8362b6f37189ddc751193205120ba"
+   },
+   "docs/images/report-light.png": {
+    "sha256": "8926dbc78b59be50419884c8de75b89b935e36f6e99bd2c067a0ae8273d63eb7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "a22d98d50c73ce22b88f2f5e5c28a1762c41c62b58d1a3a4768d37e28c3ab038",
+ "inputs": {
+  "description": "Check Docker versions for CVE-2026-17106 (docker cp destination escape) offline, with CompleteTech LLC reports.",
+  "icon_sha256": "4a7c77459126e63b81d08178146b8b8d9255ef50dff40a7c33079cebfbf5c65b",
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "override_sha256": "84b4229cd37db391b89827ca977adf040474a2ebcbc23152927685eeb32de05f",
+  "owner": "CompleteTech-Security",
+  "repo": "copyescape-check",
+  "topics": [
+   "cli",
+   "cve-2026-17106",
+   "docker",
+   "evidence-based",
+   "html-report",
+   "offline",
+   "python",
+   "security",
+   "security-audit",
+   "security-tools"
+  ],
+  "type": "security-check",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 202451,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      223.5,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Fixed in Engine 29.7.0"
+    },
+    {
+     "box": [
+      755.5,
+      243.0,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      863.6,
+      243.0,
+      254.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "AGPL-3.0 or commercial"
+    }
+   ],
+   "fingerprint": "a22d98d50c73ce22b88f2f5e5c28a1762c41c62b58d1a3a4768d37e28c3ab038",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1431655565,
+   "scale": 2,
+   "sha256": "216ac3070f1f33b82b70088326745dcc0ecc8451effbba5319a3f07a8cb8ac1a"
+  },
+  "card.svg": {
+   "bytes": 26973,
+   "fingerprint": "a22d98d50c73ce22b88f2f5e5c28a1762c41c62b58d1a3a4768d37e28c3ab038",
+   "repository_id": 1431655565,
+   "sha256": "4e9268544c17e9dd7bbd339cc3bd66e042a8362b6f37189ddc751193205120ba"
+  }
+ },
+ "provenance": {
+  "fingerprint": "a22d98d50c73ce22b88f2f5e5c28a1762c41c62b58d1a3a4768d37e28c3ab038",
+  "first_run_at": "2026-12-28T23:03:05Z",
+  "last_changed_at": "2026-12-28T23:04:06Z",
+  "last_run_at": "2026-12-28T23:04:06Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 2,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/report-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/copyescape-check",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
